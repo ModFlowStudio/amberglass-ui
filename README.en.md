@@ -32,6 +32,7 @@ AmberGlass UI gives the game's menus, windows and navigator one style: transluce
 - **Career and jobs:** cards, tables, lists and page switchers.
 - **Company:** "My trucks", "My garages" and the other management screens.
 - **Cursors:** new amber ones.
+- **ModFlow Studio in the main menu:** the studio badge and a card with our other programs. Links open only when you click them.
 - **Truck dealer and configurator:** glass windows and rounded part cards.
 - **Settings, mod manager, pause screen and dialogs.** The white help windows are now dark.
 - **On the road:** glass navigator and speedometer, notifications, vehicle, light, seat and mirror windows.
