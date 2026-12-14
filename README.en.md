@@ -31,6 +31,7 @@ AmberGlass UI gives the game's menus, windows and navigator one style: transluce
 - **Main menu:** a new layout with background photos for summer, autumn and winter.
 - **Career and jobs:** cards, tables, lists and page switchers.
 - **Company:** "My trucks", "My garages" and the other management screens.
+- **Cursors:** new amber ones.
 - **Truck dealer and configurator:** glass windows and rounded part cards.
 - **Settings, mod manager, pause screen and dialogs.** The white help windows are now dark.
 - **On the road:** glass navigator and speedometer, notifications, vehicle, light, seat and mirror windows.
@@ -64,6 +65,9 @@ The mod is tied to one game version. Wait for an update of the mod.
 
 **What does it add to the game?**
 Its mod in the `mod` folder, interface files in "Documents\Euro Truck Simulator 2" and a `winmm.dll` loader next to the game. The remove button takes all of it away.
+
+**I moved the game folder to another drive. Will it install?**
+Yes. Setup reads the `-homedir` launch option from Steam, and if the folder still is not found, you can pick it by hand.
 
 **Found a bug?**
 Tell us on [Discord](https://discord.gg/3wq4sZv55w). A screenshot plus `game.log.txt` and `newmenu_loader.log` from "Documents\Euro Truck Simulator 2" help a lot.
