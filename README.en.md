@@ -6,7 +6,7 @@
 
 **A pleasant interface for Euro Truck Simulator 2**
 
-Free · Windows 10 and 11 · ETS2 1.62.3.3s
+Free · Windows 10 and 11 · ETS2 1.62.4.2s
 
 [![Version](https://img.shields.io/github/v/release/ModFlowStudio/amberglass-ui?color=e0a22a&label=version)](https://github.com/ModFlowStudio/amberglass-ui/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/ModFlowStudio/amberglass-ui/total?color=e0a22a&label=downloads)](https://github.com/ModFlowStudio/amberglass-ui/releases)
@@ -31,7 +31,9 @@ AmberGlass UI gives the game's menus, windows and navigator one style: transluce
 - **Main menu:** a new layout with background photos for summer, autumn and winter.
 - **Career and jobs:** cards, tables, lists and page switchers.
 - **Company:** "My trucks", "My garages" and the other management screens.
-- **Cursors:** new amber ones.
+- **Cursors:** their own, the colour follows the season.
+- **Seasons:** amber in summer, reddish copper with falling leaves in autumn, blue with snow in winter. The main menu photos change too. Pick the season and turn the effects off on the "AmberGlassUI" page in the main menu, the version history is there as well.
+- **New windows:** skills, mail.
 - **ModFlow Studio in the main menu:** the studio badge and a card with our other programs. Links open only when you click them.
 - **Truck dealer and configurator:** glass windows and rounded part cards.
 - **Settings, mod manager, pause screen and dialogs.** The white help windows are now dark.
@@ -42,7 +44,7 @@ AmberGlass UI gives the game's menus, windows and navigator one style: transluce
 ## Requirements
 
 - Windows 10 or 11, 64-bit.
-- Euro Truck Simulator 2 from Steam, version **1.62.3.3s**. On other versions most of the interface stays stock.
+- Euro Truck Simulator 2 from Steam, version **1.62.4.2s** (1.62.3.3s works too). On other versions most of the interface stays stock.
 - The game running on DirectX 11.
 - Tested at 2560×1440 with the Russian language.
 - Single player only. Do not use it with TruckersMP. American Truck Simulator is not supported.
