@@ -32,7 +32,7 @@ AmberGlass UI gives the game's menus, windows and navigator one style: transluce
 - **Career and jobs:** cards, tables, lists and page switchers.
 - **Company:** "My trucks", "My garages" and the other management screens.
 - **Cursors:** their own, the colour follows the season.
-- **Seasons:** amber in summer, reddish copper with falling leaves in autumn, blue with snow in winter. The main menu photos change too. Pick the season and turn the effects off on the "AmberGlassUI" page in the main menu, the version history is there as well.
+- **Seasons:** amber in summer, reddish copper with falling leaves in autumn, blue with snow in winter. The main menu photos change too. Pick the season and turn the effects off on the "AmberGlassUI" page in the main menu, the version history and links to our sites and chats are there as well.
 - **New windows:** skills, mail.
 - **ModFlow Studio in the main menu:** the studio badge and a card with our other programs. Links open only when you click them.
 - **Truck dealer and configurator:** glass windows and rounded part cards.
